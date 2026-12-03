@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nfc-reader"
+version = "1.0.0"
+description = "Read and write NFC/RFID cards with a PN532 / PCR532 reader - digital business cards included"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = ["pyserial>=3.5"]
+
+[project.scripts]
+nfc-reader = "nfcreader.cli:main"
+
+[tool.setuptools]
+packages = ["nfcreader"]

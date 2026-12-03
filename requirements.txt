@@ -1,0 +1,13 @@
+# The only external dependency of the NFC Reader.
+#
+#   Windows :  py -m pip install -r requirements.txt
+#   Linux   :  python3 -m pip install -r requirements.txt
+#   macOS   :  python3 -m pip install -r requirements.txt
+#
+# Tkinter is part of the standard Python distribution:
+#   Windows - included with the python.org installer
+#   Ubuntu  - sudo apt install python3-tk
+#   Fedora  - sudo dnf install python3-tkinter
+#   macOS   - included with the python.org installer (brew python needs: brew install python-tk)
+
+pyserial>=3.5
